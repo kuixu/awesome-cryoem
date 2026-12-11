@@ -75,6 +75,7 @@ Please take a quick look at the [contribution guidelines](.github/CONTRIBUTING.m
 * [Pathwalker](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3307788/pdf/nihms350767.pdf) - Constructing and Validating Initial Cα Models from Subnanometer Resolution Density Maps with Pathwalking, TSP
 * [EMBuilder](https://www.nature.com/articles/s41598-017-02725-w) - EMBuilder: A Template Matching-based Automatic Model-building Program for High-resolution Cryo-Electron Microscopy Maps
 * Cryoem-cloud-tools: A software platform to deploy and manage cryo-EM jobs in the cloud. [[paper]](https://europepmc.org/article/PMC/6091888), [[papge]](http://cryoem-tools.cloud/)
+* [CryoCloud](https://cryocloud.io/) - Cloud-native platform for cryo-EM data processing, from raw data to high-resolution structures in hours.
 
 ## Technologies
 [back to top](#readme) 
